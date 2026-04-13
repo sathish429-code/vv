@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <!-- Modern stylish fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="theme-blue">
+        <!-- Intro Section (Blue Theme) -->
+        <section id="intro" class="fullscreen-section active">
+            <div class="content">
+                <button id="playBtn" class="play-btn">
+                    <span class="play-icon">▶</span>
+                    <span>Click pannitu keluu...</span>
+                </button>
+                <div id="waveform" class="waveform hidden">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content (Hidden Initially) -->
+        <section id="mainContent" class="hidden">
+            <h1 class="main-title">Reasons to Reject My Proposal…</h1>
+            
+            <div class="accordion-container">
+                <!-- Item 1: Parents -->
+                <div class="accordion-item">
+                    <button class="accordion-header">Parents</button>
+                    <div class="accordion-content">
+                        <p>naa avangala easya convice pannidran. unaku okay naa unakaaga naa preceptor kooda aaguran. then kandipa unga veetla ena accept pannuvanga.</p>
+                    </div>
+                </div>
+                <!-- Item 2: Past Experience -->
+                <div class="accordion-item">
+                    <button class="accordion-header">past experience</button>
+                    <div class="accordion-content">
+                        <p>Romba laam yosikaatha. naa epovumey unakaga irupan. elathaiyum marandhutu kandipa oru new life ah start panlaam. Naa kadipa una nalla paathupan. enoda anbu and care epovum koraiyadhu even if you say 'No'. No more expectation di. Real Love is only giving atha kuduka naa ready.</p>
+                    </div>
+                </div>
+                <!-- Item 3: Not interest in marriage -->
+                <div class="accordion-item">
+                    <button class="accordion-header">Not interest in marriage</button>
+                    <div class="accordion-content">
+                        <p>eppdiyum una marrige panna solli force panna thaan seivanga aswell as my family too. yaaruney teriyathavangala marrige panni avangala understand pannikitu vaalradhu romba kastam. if avanga namaku set aagalana life will be changed. athoda pain romba perusa irukum. so teriyatha kadavul ku terinja pei ye mel la.</p>
+                        <p class="note">(Note: naa ena thaan ma pei sonnan 😅)</p>
+                    </div>
+                </div>
+                <!-- Item 4: frindship poidum -->
+                <div class="accordion-item">
+                    <button class="accordion-header">frindship poidum</button>
+                    <div class="accordion-content">
+                        <p>naa assurence kudukuran namma frindship epovumey orey maadhiri thaan irukum. ithey maadhiri epovum nalla jollya irukalaam. same time life laiyum serious ah plan panni onna grow aagalaam.</p>
+                    </div>
+                </div>
+                <!-- Item 5: Financial Status -->
+                <div class="accordion-item">
+                    <button class="accordion-header">Financial Status</button>
+                    <div class="accordion-content">
+                        <p>Dept nu perusa enga kitta eadhum illa di. and naa ipo konjam earn panran savings um iruku. and enaku konjam time kudutha kandipaa naa life la innum nalla periya aala varuvan. andha nambikai enaku iruku athukaaga work pannavum start pannitan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fun Section -->
+            <div class="fun-section">
+                <h2>cringe Kavithai</h2>
+                <div class="kavithai-reveal" id="cringeKavithaiReveal">
+                    <button id="cringeRevealBtn" class="reveal-btn">Reveal 👀</button>
+                    <div id="cringeKavithaiText" class="hidden text-content">
+                        <p>
+                            kanja kudikiyaagavum aaga thayar nee ennai kalyanam seivadharkku okay sonnal
+                            <br><span class="note" style="display:inline-block; margin-top:0.5rem;">( so neenga ena thiruthalaam 😅)</span>
+                        </p>
+                    </div>
+                </div>
+
+                <h2 style="margin-top: 4rem;">Kavithai</h2>
+                <div class="kavithai-reveal" id="realKavithaiReveal">
+                    <button id="realRevealBtn" class="reveal-btn">Reveal 👀</button>
+                    <div id="realKavithaiText" class="hidden text-content">
+                        <p>நீ எனக்கு இப்படித்தான் வேண்டுமென்பதெல்லாம் இல்லை. உனக்கு எப்படியோ அப்படியே எதோ ஒரு ரூபத்தில் என்னிடம் உன் இருப்பை உணர்த்து. நீ எதுவாக இருக்கிறாயோ அதுவாகவே போதும். இரு</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final Section -->
+            <div class="final-section" id="finalSection">
+                <h1 class="proposal-heading">
+                    <span class="first-part">Will You...</span>
+                    <br>
+                    <span class="second-part" id="marryMeText">Marry Me?</span>
+                </h1>
+                <div class="buttons-container">
+                    <button id="yesBtn" class="yes-btn">YES ❤️</button>
+                </div>
+                <div id="noButtonBox" class="no-button-box">
+                    <button id="noBtn" class="no-btn">NO 💔</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Screen -->
+        <section id="successScreen" class="fullscreen-section hidden">
+            <div class="success-content">
+                <h1 class="success-title">Namma thaan</h1>
+                <div class="success-heart-container">
+                    <div class="success-heart">❤️</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Audio Elements -->
+        <audio id="bgAudio" src="my_audio.mp3"></audio>
+        <!-- Background love theme audio -->
+        <audio id="themeAudio" src="BG Music.mp3" loop></audio>
+        <!-- Adding some romantic bg music for the YES click -->
+        <audio id="successAudio" src="end credit.mp3" loop></audio>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
